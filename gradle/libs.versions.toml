@@ -1,0 +1,13 @@
+[versions]
+lombok = "1.18.34"
+datafaker = "2.5.3"
+junit-jupiter = "5.8.1"
+assertj = "3.27.6"
+mockito = "5.20.0"
+
+[libraries]
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+datafaker = { module = "net.datafaker:datafaker", version.ref = "datafaker" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit-jupiter" }
+assertj = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }

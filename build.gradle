@@ -11,16 +11,13 @@ repositories {
 }
 
 dependencies {
-    def lombokVersion = '1.18.34'
+    compileOnly libs.lombok
+    annotationProcessor libs.lombok
+    implementation libs.datafaker
 
-    compileOnly "org.projectlombok:lombok:$lombokVersion"
-    annotationProcessor "org.projectlombok:lombok:$lombokVersion"
-
-    implementation 'net.datafaker:datafaker:2.5.3'
-
-    testImplementation 'org.junit.jupiter:junit-jupiter:5.8.1'
-    testImplementation 'org.assertj:assertj-core:3.27.6'
-    testImplementation 'org.mockito:mockito-core:5.20.0'
+    testImplementation libs.junit.jupiter
+    testImplementation libs.assertj
+    testImplementation libs.mockito.core
 }
 
 test {
